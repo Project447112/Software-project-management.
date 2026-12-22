@@ -1,0 +1,9 @@
+Task,Story,Task Owner,Student ID,Status,Estimated Hours,Planned Day
+T9 – Write acceptance tests and recommendation order,US03 (3),Imamu Hasan,2026citi356,To do,3,Planned D1
+T10 – Design S3 action cards,US03,Rawaha Jani Rasin,2026citi328,To do,4,Planned D3
+"T11 – Review, refactor, verify all three tests",US03,Sadia,2026citi382,To do,4,Planned D5
+T12 – Write online presence tests and scoring example,US05 (3),Imamu Hasan,2026citi356,To do,3,Planned D5
+T13 – Design S4 online presence screen,US05,Rawaha Jani Rasin,2026citi328,To do,4,Planned D7
+T14 – Review two tests and accessibility,US05,Sadia,2026citi382,To do,3,Planned D8
+"T15 – Write integration tests and rules, design S5",US09 (2),Imamu Hasan,2026citi356,To do,5,Planned D9
+"T16 – Review S5, confirm all three tests and release pack",US09,Sadia,2026citi382,To do,4,Planned D10
